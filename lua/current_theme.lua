@@ -1,1 +1,1 @@
-vim.cmd.colorscheme("Spink")
+vim.cmd.colorscheme("ayu-mirage")

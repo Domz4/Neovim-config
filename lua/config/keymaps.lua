@@ -31,7 +31,7 @@ km("n", "<leader>fw", "<cmd>Telescope live_grep<cr>",
 km("n", "<leader>fb", "<cmd>Telescope buffers<cr>", {desc = "List open buffers"})
 km("n", "<leader>ff", "<cmd>Telescope<cr>", {desc = "Open Telescope"})
 km("n", "<leader>fj", "<cmd>Telescope file_browser<cr>", {desc = "File browser"})
-km("n", "<leader>e", ":Telescope file_browser path=%:p:h select_buffer=true<CR>")
+km("n", "<leader>e", "<CMD>Oil<CR>")
 km("n", "<C-s>", "<cmd>w<cr>", {desc = "Save file"})
 
 km("n", "<C-h>", "<C-w>h")

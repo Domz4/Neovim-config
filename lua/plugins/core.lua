@@ -71,10 +71,19 @@ return {
             })
         end
     }, {
-        "nvim-telescope/telescope-file-browser.nvim",
-        dependencies = {
-            "nvim-telescope/telescope.nvim", "nvim-lua/plenary.nvim"
-        }
+        "stevearc/oil.nvim",
+        config = function()
+            require("oil").setup({
+                keymaps = {["<C-r>"] = "actions.refresh"},
+
+                view_options = {
+                    -- Show files and directories that start with "."
+                    show_hidden = true
+                }
+
+            })
+        end
+
     }, {
         "folke/trouble.nvim",
         opts = {}, -- for default options, refer to the configuration section for custom setup.
