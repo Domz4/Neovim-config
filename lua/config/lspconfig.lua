@@ -7,9 +7,12 @@ vim.lsp.config("lua_ls", {
     settings = {Lua = {diagnostics = {globals = {"vim"}}}}
 })
 
+vim.lsp.config("clangd", {init_options = {fallbackFlags = {'--std=c++20'}}})
+
 vim.lsp.enable('pyright')
 vim.lsp.enable('lua_ls')
 vim.lsp.enable("clangd")
+vim.lsp.enable('jdtls')
 
 local severity = vim.diagnostic.severity
 

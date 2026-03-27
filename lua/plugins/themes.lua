@@ -17,11 +17,16 @@ return {
     {"Rigellute/shades-of-purple.vim"}, {"NTBBloodbath/doom-one.nvim"},
     {"nvimdev/oceanic-material"}, {"sts10/vim-pink-moon"},
     {"bettervim/yugen.nvim"}, {"andreasvc/vim-256noir"}, {"jsit/toast.vim"},
-    {"KabbAmine/yowish.vim"}, {"TroyFletcher/vim-colors-synthwave"}, {
+    {"olimorris/onedarkpro.nvim"}, {"KabbAmine/yowish.vim"},
+    {"cpea2506/one_monokai.nvim"}, {"Mofiqul/adwaita.nvim"},
+    {"ficcdaf/ashen.nvim"}, {"armannikoyan/rusty"},
+    {"cryptomilk/nightcity.nvim"},
+    {"ChristianChiarulli/nvcode-color-schemes.vim"},
+    {"TroyFletcher/vim-colors-synthwave"}, {
         "norcalli/nvim-colorizer.lua",
         config = function() require("colorizer").setup() end
 
-    }, {"Mofiqul/vscode.nvim"}
+    }
 
 }
 

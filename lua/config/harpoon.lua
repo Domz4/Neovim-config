@@ -18,6 +18,8 @@ vim.keymap.set("n", "<C-7>", function() harpoon:list():select(7) end)
 vim.keymap.set("n", "<C-8>", function() harpoon:list():select(8) end)
 vim.keymap.set("n", "<C-9>", function() harpoon:list():select(9) end)
 
--- Toggle previous & next buffers stored within Harpoon list
-vim.keymap.set("n", "<C-S-P>", function() harpoon:list():prev() end)
-vim.keymap.set("n", "<C-S-N>", function() harpoon:list():next() end)
+-- Jump to the previous item in the list with Alt + e
+vim.keymap.set("n", "<M-e>", function() harpoon:list():prev() end)
+
+-- Jump to the next item in the list with Alt + r
+vim.keymap.set("n", "<M-r>", function() harpoon:list():next() end)

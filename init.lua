@@ -1,5 +1,8 @@
 local opt = vim.opt
 
+opt.termguicolors = true -- Essential for pretty colorschemes
+opt.background = "dark"
+
 opt.relativenumber = true -- Great for jumping lines
 opt.number = true -- Show absolute line number on current line
 opt.tabstop = 4 -- 4 spaces for tabs
@@ -9,7 +12,7 @@ opt.cursorline = true -- Highlight current line
 opt.clipboard = "unnamedplus"
 opt.laststatus = 3
 opt.undofile = true
-opt.termguicolors = true -- Essential for pretty colorschemes
+opt.hidden = true
 
 -- load plugins after options
 require("config.options")
